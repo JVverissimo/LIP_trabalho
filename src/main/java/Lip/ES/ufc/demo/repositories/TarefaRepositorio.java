@@ -1,4 +1,4 @@
-package repositories;
+package Lip.ES.ufc.demo.repositories;
 
 import models.Tarefa;
 import models.Usuario;

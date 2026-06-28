@@ -1,3 +1,6 @@
+package Lip.ES.ufc.demo.repositories;
+
+
 import models.Usuario;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
