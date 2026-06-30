@@ -42,4 +42,6 @@ public class Usuario {
     // O 'mappedBy' aponta para o atributo 'usuario' que estará na classe Tarefa
     @OneToMany(mappedBy = "usuario", cascade = CascadeType.ALL, orphanRemoval = true)
     private List<Tarefa> tarefas = new ArrayList<>();
+
+    
 }

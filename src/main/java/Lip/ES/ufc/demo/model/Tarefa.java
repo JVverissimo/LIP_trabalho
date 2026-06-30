@@ -3,11 +3,18 @@ package Lip.ES.ufc.demo.model;
 import jakarta.persistence.*;
 import java.time.LocalDate;
 import java.util.UUID;
+import lombok.Data;
+import lombok.AllArgsConstructor;
+import lombok.NoArgsConstructor;
+
 
 @Entity
 @Table(name = "tarefa")
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
 public class Tarefa {
-
+    
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
     private UUID id;
@@ -31,4 +38,10 @@ public class Tarefa {
     private Usuario usuario;
 
     // Getters, Setters e Métodos de negócio...
+    public void alterarStatus(StatusTarefa novoStatus) {
+        this.status = novoStatus;
+        if (novoStatus == StatusTarefa.Concluida) {
+            this.dataConclusao = LocalDate.now();
+        }
+    }
 }
